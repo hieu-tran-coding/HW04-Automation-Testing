@@ -7,7 +7,8 @@ const testData = JSON.parse(
 );
 
 test.describe('FR-5: Product Listing and Search', () => {
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page }, testInfo) => {
+    testInfo.annotations.push({ type: 'Run by', description: '23120044' });
     const productsLoaded = page.waitForResponse(
       (res) => res.url().includes('/api/products') && res.status() === 200
     );
