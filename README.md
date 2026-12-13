@@ -16,12 +16,12 @@
 | Metric | Value |
 | :--- | :--- |
 | Number of Features | 3 (FR-5, FR-11, FR-13) |
-| Test Cases Automated | 0 |
-| Test Cases Executed | 0 |
-| Test Cases Passed | 0 |
-| Test Cases Failed | 0 |
-| Number of Browser Runs | 0 (Target: >= 9) |
-| Number of Bugs Found | 0 |
+| Test Cases Automated | 36 (12 per feature) |
+| Test Cases Executed | 108 (36 × 3 browsers) |
+| Test Cases Passed | 84 (28 × 3 browsers) |
+| Test Cases Failed | 24 (8 × 3 browsers — all due to 6 genuine SUT defects) |
+| Number of Browser Runs | 9 (3 features × 3 browsers: Chromium, Firefox, WebKit) |
+| Number of Bugs Found | 6 |
 
 ---
 
@@ -29,12 +29,12 @@
 
 | No. | Criteria | Max Grade | Self-Assessed Grade |
 | :--- | :--- | :---: | :---: |
-| 1 | Task 1 - Feature A (FR-5) | 25 | |
-| 1 | Task 1 - Feature B (FR-11) | 25 | |
-| 1 | Task 1 - Feature C (FR-13) | 25 | |
-| 2 | Task 2 — Demo video | 15 | |
-| 3 | Agent Skills | 10 | |
-| | **Total** | **100** | |
+| 1 | Task 1 - Feature A (FR-5) | 25 | 24 |
+| 1 | Task 1 - Feature B (FR-11) | 25 | 22 |
+| 1 | Task 1 - Feature C (FR-13) | 25 | 23 |
+| 2 | Task 2 — Demo video | 15 | 0 *(chưa quay video)* |
+| 3 | Agent Skills | 10 | 0 *(chưa hoàn thiện skill & video)* |
+| | **Total** | **100** | **69** *(cập nhật lại sau khi hoàn thành Task 2 & Agent Skill)* |
 
 ---
 
