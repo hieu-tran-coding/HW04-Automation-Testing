@@ -22,7 +22,20 @@ async function getUserToken(request: APIRequestContext) {
   return body.token as string;
 }
 
+async function openAuthenticatedDashboard(page: import('@playwright/test').Page, adminToken: string) {
+  await page.goto(testData.adminUrl);
+  await page.evaluate((t) => localStorage.setItem('adminToken', t), adminToken);
+  const ordersLoaded = page.waitForResponse(
+    (res) => res.url().includes('/api/admin/orders') && res.status() === 200
+  );
+  await page.reload();
+  await ordersLoaded;
+}
+
 test.describe('FR-13: Admin Dashboard', () => {
+  test.beforeEach(async ({}, testInfo) => {
+    testInfo.annotations.push({ type: 'Run by', description: '23120044' });
+  });
   for (const tc of testData.invalidLoginCases) {
     test(`${tc.id}: ${tc.title}`, async ({ page }) => {
       await page.goto(testData.adminUrl);
