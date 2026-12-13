@@ -36,6 +36,8 @@ test.describe('FR-5: Product Listing and Search', () => {
           page.waitForResponse((res) => res.url().includes('/api/products')),
           searchButton.click(),
         ]);
+        await expect(searchInput).toHaveValue(tc.query);
+        await expect(searchButton).toBeEnabled();
       }
 
       const productCards = page.locator('.grid > div');
