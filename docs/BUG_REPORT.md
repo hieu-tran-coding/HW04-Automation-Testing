@@ -9,7 +9,7 @@
 
 ## BUG-01: [FR-5] Thiếu thông báo Empty State khi tìm kiếm không có kết quả
 - **Test Case phát hiện:** `FR05-TC06` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #1]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/1`
 - **Mức độ (Severity):** Medium
 - **Các bước tái hiện:**
   1. Mở trang chủ `http://localhost:5173`.
@@ -24,7 +24,7 @@
 
 ## BUG-02: [FR-5] Lỗ hổng XSS khi hiển thị từ khóa tìm kiếm
 - **Test Case phát hiện:** `FR05-TC09` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #2]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/2`
 - **Mức độ (Severity):** High (Security)
 - **Các bước tái hiện:**
   1. Mở trang chủ `http://localhost:5173`.
@@ -39,7 +39,7 @@
 
 ## BUG-03: [FR-5] Trang chủ có 2 thẻ `<h1>` thay vì đúng 1 thẻ `<h1>`
 - **Test Case phát hiện:** `FR05-TC11` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #3]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/3`
 - **Mức độ (Severity):** Low (Accessibility / SRS Compliance)
 - **Các bước tái hiện:**
   1. Mở trang chủ `http://localhost:5173`.
@@ -54,7 +54,7 @@
 
 ## BUG-04: [FR-5] Ảnh sản phẩm thiếu `alt` text và giá hiển thị `VND` thay vì `₫`
 - **Test Case phát hiện:** `FR05-TC12` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #4]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/4`
 - **Mức độ (Severity):** Low (UI / Accessibility)
 - **Các bước tái hiện:**
   1. Mở trang chủ `http://localhost:5173`.
@@ -69,7 +69,7 @@
 
 ## BUG-05: [FR-11] User vẫn có thể hủy đơn hàng ở trạng thái `shipping` (Đang giao)
 - **Test Case phát hiện:** `FR11-TC03` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #5]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/5`
 - **Mức độ (Severity):** High (Business Logic)
 - **Các bước tái hiện:**
   1. Tạo đơn hàng và chuyển trạng thái sang `shipping` (`Đang giao`).
@@ -84,7 +84,7 @@
 
 ## BUG-06: [FR-13] Admin Dashboard nhân đôi tổng doanh thu (`total_amount * 2`)
 - **Test Case phát hiện:** `FR13-TC04`, `FR13-TC05`, `FR13-TC06` (Fail trên Chromium, Firefox, WebKit)
-- **GitHub Issue:** `[TODO: Link Issue #6]`
+- **GitHub Issue:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing/issues/6`
 - **Mức độ (Severity):** High (Business Logic)
 - **Các bước tái hiện:**
   1. Có ít nhất 1 đơn hàng ở trạng thái `delivered` với `total_amount = 350000`.

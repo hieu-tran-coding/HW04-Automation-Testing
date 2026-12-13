@@ -3,8 +3,8 @@
 - **Student ID:** `23120044`
 - **SUT:** EShop (`https://github.com/ttbhanh/eshop-sut`)
 - **Public GitHub Repository:** `https://github.com/hieu-tran-coding/HW04-Automation-Testing`
-- **Unlisted YouTube Demo Video (Task 2):** `[TODO: Dán link YouTube video >= 5 phút]`
-- **Agent Skill Demo Video:** `[TODO: Dán link YouTube video demo Agent Skill]`
+- **Unlisted YouTube Demo Video (Task 2):** `https://youtu.be/z6GSbJH6jTY`
+- **Agent Skill Demo Video:** `N/A (Không thực hiện demo Agent Skill)`
 
 ---
 

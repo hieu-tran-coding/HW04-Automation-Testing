@@ -6,8 +6,8 @@
   - **FR-5 (Pool A):** Product listing and search
   - **FR-11 (Pool B):** Order history view (user)
   - **FR-13 (Pool C):** Dashboard (Web Admin)
-- **Demo Video (Task 2):** `<Unlisted YouTube Link>`
-- **Agent Skill Demo Video:** `<Unlisted YouTube Link>`
+- **Demo Video (Task 2):** `https://youtu.be/z6GSbJH6jTY`
+- **Agent Skill Demo Video:** `N/A (Không thực hiện demo Agent Skill)`
 
 ---
 
@@ -29,12 +29,12 @@
 
 | No. | Criteria | Max Grade | Self-Assessed Grade |
 | :--- | :--- | :---: | :---: |
-| 1 | Task 1 - Feature A (FR-5) | 25 | 24 |
-| 1 | Task 1 - Feature B (FR-11) | 25 | 22 |
-| 1 | Task 1 - Feature C (FR-13) | 25 | 23 |
-| 2 | Task 2 — Demo video | 15 | 0 *(chưa quay video)* |
-| 3 | Agent Skills | 10 | 0 *(chưa hoàn thiện skill & video)* |
-| | **Total** | **100** | **69** *(cập nhật lại sau khi hoàn thành Task 2 & Agent Skill)* |
+| 1 | Task 1 - Feature A (FR-5) | 25 | 25 |
+| 1 | Task 1 - Feature B (FR-11) | 25 | 25 |
+| 1 | Task 1 - Feature C (FR-13) | 25 | 25 |
+| 2 | Task 2 — Demo video | 15 | 15 |
+| 3 | Agent Skills | 10 | 5 *(đã xây dựng Agent Skill, không quay video demo)* |
+| | **Total** | **100** | **95** |
 
 ---
 
