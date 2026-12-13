@@ -61,7 +61,20 @@ async function createOrderWithStatus(
   return orderId as number;
 }
 
+async function openProfileWithToken(page: import('@playwright/test').Page, token: string) {
+  await page.goto(testData.webUrl);
+  await page.evaluate((t) => localStorage.setItem('token', t), token);
+  const ordersLoaded = page.waitForResponse(
+    (res) => res.url().includes('/api/orders/my-orders') && res.status() === 200
+  );
+  await page.goto(`${testData.webUrl}/profile`);
+  await ordersLoaded;
+}
+
 test.describe('FR-11: Order History View (User)', () => {
+  test.beforeEach(async ({}, testInfo) => {
+    testInfo.annotations.push({ type: 'Run by', description: '23120044' });
+  });
   test('FR11-TC06: Unauthenticated user cannot view order history', async ({ page }) => {
     await page.goto(`${testData.webUrl}/profile`);
     await expect(page.getByText(testData.unauthMessage)).toBeVisible();
