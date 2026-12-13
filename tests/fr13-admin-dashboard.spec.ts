@@ -120,19 +120,14 @@ test.describe('FR-13: Admin Dashboard', () => {
         .filter((o) => o.status === 'delivered')
         .reduce((sum, o) => sum + Number(o.total_amount || 0), 0);
 
-      await page.goto(testData.adminUrl);
-      await page.evaluate((t) => localStorage.setItem('adminToken', t), adminToken);
-      const ordersLoaded = page.waitForResponse(
-        (res) => res.url().includes('/api/admin/orders') && res.status() === 200
-      );
-      await page.reload();
-      await ordersLoaded;
+      await openAuthenticatedDashboard(page, adminToken);
 
       const revenueCard = page.locator('div.bg-white', { hasText: 'Tổng doanh thu (Delivered)' });
       await expect(revenueCard).toBeVisible();
       const displayedText = await revenueCard.locator('p').innerText();
       const numericDisplayed = Number(displayedText.replace(/[^\d]/g, ''));
 
+      expect(numericDisplayed).toBeGreaterThanOrEqual(0);
       expect(numericDisplayed).toBe(expectedRevenue);
     });
   }
