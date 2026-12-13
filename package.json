@@ -1,0 +1,23 @@
+{
+  "name": "submission",
+  "version": "1.0.0",
+  "description": "- **Student ID:** `<StudentID>` - **SUT:** [EShop](https://github.com/ttbhanh/eshop-sut) - **Selected Features:**   - **FR-5 (Pool A):** Product listing and search   - **FR-11 (Pool B):** Order history view (user)   - **FR-13 (Pool C):** Dashboard (Web Admin) - **Demo Video (Task 2):** `<Unlisted YouTube Link>` - **Agent Skill Demo Video:** `<Unlisted YouTube Link>`",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "csv-parse": "^7.0.3",
+    "typescript": "^7.0.2"
+  }
+}

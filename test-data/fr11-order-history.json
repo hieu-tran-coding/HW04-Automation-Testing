@@ -1,0 +1,45 @@
+{
+  "feature": "FR-11: Order History View (User)",
+  "webUrl": "http://localhost:5173",
+  "apiUrl": "http://localhost:3000/api",
+  "statusCases": [
+    {
+      "id": "FR11-TC01",
+      "status": "pending",
+      "expectedLabel": "Chờ xác nhận",
+      "expectedBadgeClass": "bg-yellow-100",
+      "userCanCancel": true
+    },
+    {
+      "id": "FR11-TC02",
+      "status": "confirmed",
+      "expectedLabel": "Đã xác nhận",
+      "expectedBadgeClass": "bg-indigo-100",
+      "userCanCancel": true
+    },
+    {
+      "id": "FR11-TC03",
+      "status": "shipping",
+      "expectedLabel": "Đang giao",
+      "expectedBadgeClass": "bg-blue-100",
+      "userCanCancel": false
+    },
+    {
+      "id": "FR11-TC04",
+      "status": "delivered",
+      "expectedLabel": "Đã giao",
+      "expectedBadgeClass": "bg-green-100",
+      "userCanCancel": false
+    },
+    {
+      "id": "FR11-TC05",
+      "status": "canceled",
+      "expectedLabel": "Đã hủy",
+      "expectedBadgeClass": "bg-red-100",
+      "userCanCancel": false
+    }
+  ],
+  "tableHeaders": ["Mã ĐH", "Ngày đặt", "Tổng tiền", "Trạng thái", "Thao tác"],
+  "emptyMessage": "Bạn chưa có đơn hàng nào.",
+  "unauthMessage": "Vui lòng đăng nhập"
+}

@@ -1,0 +1,56 @@
+{
+  "feature": "FR-13: Admin Dashboard",
+  "adminUrl": "http://localhost:5174",
+  "apiUrl": "http://localhost:3000/api",
+  "adminCredentials": {
+    "email": "admin@eshop.com",
+    "password": "Admin123!"
+  },
+  "nonAdminCredentials": {
+    "email": "test@eshop.com",
+    "password": "Test1234!"
+  },
+  "invalidLoginCases": [
+    {
+      "id": "FR13-TC01",
+      "title": "Non-admin user is rejected from Admin Dashboard",
+      "email": "test@eshop.com",
+      "password": "Test1234!",
+      "expectedAlert": "Bạn không phải là admin!"
+    },
+    {
+      "id": "FR13-TC02",
+      "title": "Invalid password is rejected",
+      "email": "admin@eshop.com",
+      "password": "WrongPassword123",
+      "expectedAlert": "Đăng nhập thất bại"
+    },
+    {
+      "id": "FR13-TC03",
+      "title": "Empty credentials cannot access Dashboard",
+      "email": "",
+      "password": "",
+      "expectedAlert": "Đăng nhập thất bại"
+    }
+  ],
+  "revenueScenarios": [
+    {
+      "id": "FR13-TC04",
+      "title": "Revenue excludes non-delivered orders (pending, confirmed, shipping, canceled)",
+      "nonDeliveredAmounts": [100000, 250000],
+      "deliveredAmounts": []
+    },
+    {
+      "id": "FR13-TC05",
+      "title": "Revenue equals exact sum of single delivered order",
+      "nonDeliveredAmounts": [],
+      "deliveredAmounts": [350000]
+    },
+    {
+      "id": "FR13-TC06",
+      "title": "Revenue equals exact sum of multiple delivered orders",
+      "nonDeliveredAmounts": [150000],
+      "deliveredAmounts": [200000, 300000]
+    }
+  ]
+}

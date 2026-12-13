@@ -1,0 +1,100 @@
+{
+  "feature": "FR-5: Product Listing and Search",
+  "baseUrl": "http://localhost:5173",
+  "searchCases": [
+    {
+      "id": "FR05-TC01",
+      "title": "Display all seeded products on home page load",
+      "type": "positive",
+      "query": "",
+      "expectedMinCount": 5,
+      "expectedProductNames": ["iPhone 15 Pro Max", "Samsung Galaxy S24 Ultra", "MacBook Pro M3"]
+    },
+    {
+      "id": "FR05-TC02",
+      "title": "Search with exact product name returns matching product",
+      "type": "positive",
+      "query": "iPhone 15 Pro Max",
+      "expectedMinCount": 1,
+      "expectedProductNames": ["iPhone 15 Pro Max"]
+    },
+    {
+      "id": "FR05-TC03",
+      "title": "Search with partial keyword returns matching products",
+      "type": "positive",
+      "query": "Galaxy",
+      "expectedMinCount": 1,
+      "expectedProductNames": ["Samsung Galaxy S24 Ultra"]
+    },
+    {
+      "id": "FR05-TC04",
+      "title": "Search is case-insensitive",
+      "type": "positive",
+      "query": "macbook",
+      "expectedMinCount": 1,
+      "expectedProductNames": ["MacBook Pro M3"]
+    },
+    {
+      "id": "FR05-TC05",
+      "title": "Search with empty string after filtering restores full list",
+      "type": "positive",
+      "query": "",
+      "preQuery": "iPhone",
+      "expectedMinCount": 5,
+      "expectedProductNames": ["iPhone 15 Pro Max", "Keychron Q1"]
+    },
+    {
+      "id": "FR05-TC06",
+      "title": "Search with non-existent keyword displays empty state message",
+      "type": "negative",
+      "query": "NonExistentProductXYZ999",
+      "expectedMinCount": 0,
+      "expectEmptyState": true
+    },
+    {
+      "id": "FR05-TC07",
+      "title": "Search with whitespace-only query handles gracefully",
+      "type": "edge",
+      "query": "   ",
+      "expectedMinCount": 0,
+      "expectNoCrash": true
+    },
+    {
+      "id": "FR05-TC08",
+      "title": "Search with special characters does not crash UI",
+      "type": "edge",
+      "query": "!@#$%^&*()",
+      "expectedMinCount": 0,
+      "expectNoCrash": true
+    },
+    {
+      "id": "FR05-TC09",
+      "title": "Search keyword with HTML/XSS payload is escaped safely",
+      "type": "negative",
+      "query": "<b id='xss-test'>XSS_PAYLOAD</b>",
+      "expectSafeRender": true,
+      "forbiddenSelector": "#xss-test"
+    },
+    {
+      "id": "FR05-TC10",
+      "title": "Search with SQL injection payload does not expose raw HTML error",
+      "type": "negative",
+      "query": "' OR '1'='1",
+      "expectNoServerErrorHtml": true
+    }
+  ],
+  "srsComplianceCases": [
+    {
+      "id": "FR05-TC11",
+      "title": "Home page must have exactly one <h1> tag",
+      "type": "negative",
+      "expectedH1Count": 1
+    },
+    {
+      "id": "FR05-TC12",
+      "title": "Product cards must display non-empty alt text and currency in ₫",
+      "type": "negative",
+      "expectedCurrencySymbol": "₫"
+    }
+  ]
+}
